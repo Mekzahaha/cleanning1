@@ -1,0 +1,701 @@
+/* =========================================
+   1. Variables & Reset
+========================================= */
+:root {
+    --bg-white: #FFFFFF;
+    --bg-light: #F4F7FA;
+    --primary-blue: #1451B8;
+    --secondary-blue: #1E6CE0;
+    --dark-blue: #0D3B8E;
+    --accent-yellow: #FAD02C;
+    --accent-yellow-hover: #E5BC1B;
+    --accent-yellow-soft: #FEF9C3;
+    --accent-green: #22C55E;
+    --text-main: #1E293B;
+    --text-muted: #475569;
+    --border-color: #E2E8F0;
+    --shadow-sm: 0 4px 12px rgba(20, 81, 184, 0.06);
+    --shadow-md: 0 10px 25px rgba(20, 81, 184, 0.1);
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Sarabun', sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-white);
+    line-height: 1.6;
+}
+
+h1, h2, h3, .btn, .brand-title {
+    font-family: 'Prompt', sans-serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+.container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* =========================================
+   2. Buttons & Hover Effects
+========================================= */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: var(--transition);
+    text-align: center;
+}
+
+.btn-lg {
+    padding: 14px 32px;
+    font-size: 1.05rem;
+}
+
+.btn-block {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1rem;
+}
+
+.btn-primary {
+    background-color: var(--accent-yellow);
+    color: var(--dark-blue);
+    box-shadow: 0 4px 14px rgba(250, 208, 44, 0.4);
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-yellow-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(250, 208, 44, 0.6);
+}
+
+.btn-secondary {
+    background-color: var(--secondary-blue);
+    color: var(--bg-white);
+    box-shadow: 0 4px 14px rgba(30, 108, 224, 0.25);
+}
+
+.btn-secondary:hover {
+    background-color: var(--primary-blue);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(20, 81, 184, 0.35);
+}
+
+/* =========================================
+   3. Sticky Navbar
+========================================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--bg-white);
+    border-bottom: 1px solid var(--border-color);
+    transition: var(--transition);
+}
+
+.navbar.scrolled {
+    box-shadow: var(--shadow-sm);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 76px;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.brand-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+}
+
+.brand-subtitle {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #D4A017;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a:not(.btn) {
+    font-weight: 500;
+    color: var(--text-main);
+    position: relative;
+}
+
+.nav-links a:not(.btn)::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-blue);
+    transition: var(--transition);
+}
+
+.nav-links a:not(.btn):hover {
+    color: var(--primary-blue);
+}
+
+.nav-links a:not(.btn):hover::after {
+    width: 100%;
+}
+
+.mobile-menu-btn {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.mobile-menu-btn span {
+    width: 26px;
+    height: 3px;
+    background-color: var(--primary-blue);
+    border-radius: 2px;
+    transition: var(--transition);
+}
+
+/* =========================================
+   4. Hero Section
+========================================= */
+.hero-section {
+    background-color: var(--bg-white);
+    padding: 20px 0 60px;
+}
+
+.hero-banner-wrapper {
+    width: 100%;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.hero-banner-img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.hero-action-bar {
+    margin-top: 28px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero-tagline {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    max-width: 650px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* =========================================
+   5. Section Headers & Features
+========================================= */
+.section-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: var(--primary-blue);
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+.features-section {
+    background-color: var(--bg-light);
+    padding: 80px 0;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.feature-card {
+    background-color: var(--bg-white);
+    padding: 36px 28px;
+    border-radius: var(--radius-lg);
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+}
+
+.feature-icon-box {
+    width: 84px;
+    height: 84px;
+    margin: 0 auto 20px;
+    background-color: var(--accent-yellow-soft);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+}
+
+.feature-icon-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.feature-card h3 {
+    font-size: 1.25rem;
+    color: var(--primary-blue);
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: var(--text-muted);
+}
+
+/* =========================================
+   6. Promotion Section
+========================================= */
+.promotion-section {
+    background-color: var(--bg-white);
+    padding: 80px 0;
+}
+
+.promo-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+    background-color: var(--bg-light);
+    padding: 40px;
+    border-radius: var(--radius-lg);
+    border: 2px solid #E0EAFF;
+}
+
+.promo-image img {
+    width: 100%;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+}
+
+.promo-badge {
+    display: inline-block;
+    background-color: var(--accent-yellow);
+    color: var(--dark-blue);
+    font-family: 'Prompt', sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 6px 16px;
+    border-radius: 50px;
+    margin-bottom: 16px;
+}
+
+.promo-title {
+    font-size: 2.1rem;
+    line-height: 1.3;
+    color: var(--text-main);
+    margin-bottom: 16px;
+}
+
+.promo-title span {
+    color: var(--primary-blue);
+}
+
+.promo-desc {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    margin-bottom: 24px;
+}
+
+.promo-checklist {
+    list-style: none;
+    margin-bottom: 32px;
+}
+
+.promo-checklist li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.check-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    background-color: var(--accent-green);
+    color: var(--bg-white);
+    border-radius: 50%;
+    font-size: 0.8rem;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+/* =========================================
+   7. Packages Grid Section
+========================================= */
+.packages-section {
+    background-color: var(--bg-light);
+    padding: 80px 0;
+}
+
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    max-width: 920px;
+    margin: 0 auto;
+}
+
+.package-card {
+    background-color: var(--bg-white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+}
+
+.package-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+}
+
+.package-img-wrapper {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background-color: #f8fafc;
+}
+
+.package-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.package-card:hover .package-img-wrapper img {
+    transform: scale(1.03);
+}
+
+.package-body {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.package-body h3 {
+    font-size: 1.35rem;
+    color: var(--primary-blue);
+    margin-bottom: 6px;
+}
+
+.package-sub {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 18px;
+}
+
+.package-list {
+    list-style: none;
+    margin-bottom: 24px;
+    flex-grow: 1;
+}
+
+.package-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 0.98rem;
+}
+
+.package-footer {
+    border-top: 1px solid var(--border-color);
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.package-price {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.package-price strong {
+    display: block;
+    font-family: 'Prompt', sans-serif;
+    font-size: 1.4rem;
+    color: var(--primary-blue);
+}
+
+/* =========================================
+   8. Booking Section
+========================================= */
+.booking-section {
+    background-color: var(--bg-white);
+    padding: 80px 0;
+}
+
+.booking-box {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 48px;
+    background-color: var(--primary-blue);
+    color: var(--bg-white);
+    padding: 48px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.booking-info h2 {
+    font-size: 2rem;
+    margin-bottom: 16px;
+    color: var(--accent-yellow);
+}
+
+.booking-info p {
+    margin-bottom: 24px;
+    opacity: 0.95;
+}
+
+.contact-details p {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+.booking-form {
+    background-color: var(--bg-white);
+    color: var(--text-main);
+    padding: 32px;
+    border-radius: var(--radius-md);
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-family: 'Sarabun', sans-serif;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 3px rgba(20, 81, 184, 0.15);
+}
+
+.form-feedback {
+    margin-top: 14px;
+    text-align: center;
+    font-weight: 600;
+    color: var(--accent-green);
+}
+
+/* =========================================
+   9. Footer
+========================================= */
+.footer {
+    background-color: var(--dark-blue);
+    color: var(--bg-white);
+    padding: 36px 0;
+}
+
+.footer-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.footer-logo-wrap {
+    background-color: var(--bg-white);
+    padding: 8px;
+    border-radius: 12px;
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-brand h3 {
+    font-size: 1.15rem;
+    color: var(--accent-yellow);
+}
+
+.footer-brand p,
+.footer-copy p {
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
+
+/* =========================================
+   10. Responsive Design (Tablet & Mobile)
+========================================= */
+@media (max-width: 992px) {
+    .promo-wrapper {
+        grid-template-columns: 1fr;
+        padding: 28px;
+    }
+
+    .booking-box {
+        grid-template-columns: 1fr;
+        padding: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .mobile-menu-btn {
+        display: flex;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background-color: var(--bg-white);
+        flex-direction: column;
+        padding: 24px;
+        gap: 20px;
+        border-bottom: 1px solid var(--border-color);
+        box-shadow: var(--shadow-md);
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .packages-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 1.65rem;
+    }
+
+    .promo-title {
+        font-size: 1.75rem;
+    }
+
+    .booking-box {
+        padding: 24px 16px;
+    }
+
+    .booking-form {
+        padding: 24px 18px;
+    }
+}

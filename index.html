@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คลีนนิ่ง CLEANING SERVICE | บ้านสะอาดใจสบาย</title>
+    <!-- ฟอนต์ภาษาไทย Sarabun และ Prompt จาก Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Sticky Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="brand-logo">
+                <img src="images/logo.png" alt="คลีนนิ่ง CLEANING SERVICE โลโก้">
+                <div class="brand-text">
+                    <span class="brand-title">คลีนนิ่ง</span>
+                    <span class="brand-subtitle">CLEANING SERVICE</span>
+                </div>
+            </a>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="เปิดเมนู">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#features">จุดเด่นบริการ</a>
+                <a href="#promotion">โปรโมชั่น</a>
+                <a href="#packages">แพ็กเกจบริการ</a>
+                <a href="#booking" class="btn btn-primary nav-cta">จองบริการ</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-banner-wrapper">
+                <img src="images/banner.jpg" alt="บ้านสะอาดใจสบาย จองบริการ คลีนนิ่ง" class="hero-banner-img">
+            </div>
+            <div class="hero-action-bar">
+                <p class="hero-tagline">บริการทำความสะอาดครบวงจร โดยทีมงานมืออาชีพ ตรงเวลา ใส่ใจทุกรายละเอียด</p>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn btn-primary btn-lg">จองบริการเลย</a>
+                    <a href="#packages" class="btn btn-secondary btn-lg">ดูแพ็กเกจทั้งหมด</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Key Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ทำไมต้องเลือกใช้บริการกับเรา?</h2>
+                <p class="section-subtitle">เราดูแลบ้านของคุณเสมือนบ้านของเราเอง ด้วยมาตรฐานความสะอาดที่คุณวางใจได้</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <img src="images/icon-01.png" alt="รับประกันความสะอาด">
+                    </div>
+                    <h3>สะอาดหมดจดทุกซอกมุม</h3>
+                    <p>ตรวจสอบความเรียบร้อยตามมาตรฐานเช็กลิสต์ มั่นใจได้ในผลลัพธ์ที่สะอาดเอี่ยม</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <img src="images/icon-02.png" alt="ทีมงานมืออาชีพ">
+                    </div>
+                    <h3>ทีมงานมืออาชีพ</h3>
+                    <p>พนักงานทุกคนผ่านการอบรมทักษะการทำความสะอาดและตรวจสอบประวัติอย่างละเอียด</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <img src="images/icon-03.png" alt="ใส่ใจทุกรายละเอียด">
+                    </div>
+                    <h3>ใส่ใจและปลอดภัย</h3>
+                    <p>เลือกใช้น้ำยาทำความสะอาดที่ปลอดภัยต่อผู้อยู่อาศัย เด็ก และสัตว์เลี้ยงในบ้าน</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Promotion Section -->
+    <section id="promotion" class="promotion-section">
+        <div class="container">
+            <div class="promo-wrapper">
+                <div class="promo-image">
+                    <img src="images/promotion.jpg" alt="โปรโมชั่นทำความสะอาด เริ่มต้น 599 บาท">
+                </div>
+                <div class="promo-content">
+                    <span class="promo-badge">โปรโมชั่นสุดคุ้ม</span>
+                    <h2 class="promo-title">บ้านสะอาดใจสบาย<br>เริ่มต้นเพียง <span>599 บาท</span></h2>
+                    <p class="promo-desc">เหมาะสำหรับการทำความสะอาดทั่วไป ปัดกวาด เช็ดถู ดูแลความเรียบร้อยภายในบ้านหรือคอนโด</p>
+                    <ul class="promo-checklist">
+                        <li><span class="check-icon">✓</span> ทีมงานมืออาชีพ พร้อมอุปกรณ์พื้นฐาน</li>
+                        <li><span class="check-icon">✓</span> ตรงเวลา ใส่ใจทุกรายละเอียด</li>
+                        <li><span class="check-icon">✓</span> ไม่มีค่าใช้จ่ายแอบแฝง จองคิวง่าย</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-primary btn-lg select-package-btn" data-package="โปรโมชั่นเริ่มต้น 599 บาท">
+                        จองโปรโมชั่น 599.- ทันที
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Packages Grid Section -->
+    <section id="packages" class="packages-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">แพ็กเกจบริการของเรา</h2>
+                <p class="section-subtitle">เลือกแพ็กเกจที่ตอบโจทย์ความต้องการในการดูแลบ้านของคุณ</p>
+            </div>
+
+            <div class="packages-grid">
+                <!-- Product 1 -->
+                <div class="package-card">
+                    <div class="package-img-wrapper">
+                        <img src="images/product-01.jpg" alt="บริการทำความสะอาดครั้งใหญ่">
+                    </div>
+                    <div class="package-body">
+                        <h3>บริการทำความสะอาดครั้งใหญ่ (Big Cleaning)</h3>
+                        <p class="package-sub">ทำความสะอาดเชิงลึก ให้บ้านสะอาดหมดจด</p>
+                        <ul class="package-list">
+                            <li><span class="check-icon">✓</span> ขจัดคราบฝังแน่น</li>
+                            <li><span class="check-icon">✓</span> ทำความสะอาดซอกมุม</li>
+                            <li><span class="check-icon">✓</span> ดูแลเฟอร์นิเจอร์และพื้นที่ต่างๆ</li>
+                        </ul>
+                        <div class="package-footer">
+                            <div class="package-price">เริ่มต้น <strong>1,299 บาท</strong></div>
+                            <a href="#booking" class="btn btn-secondary select-package-btn" data-package="บริการทำความสะอาดครั้งใหญ่ (1,299 บาท)">
+                                เลือกแพ็กเกจนี้
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="package-card">
+                    <div class="package-img-wrapper">
+                        <img src="images/product-02.jpg" alt="บริการทำความสะอาดห้องครัวและห้องน้ำ">
+                    </div>
+                    <div class="package-body">
+                        <h3>บริการทำความสะอาดห้องครัวและห้องน้ำ</h3>
+                        <p class="package-sub">ใส่ใจสุขอนามัย สะอาดทุกพื้นที่สำคัญ</p>
+                        <ul class="package-list">
+                            <li><span class="check-icon">✓</span> ขจัดคราบมันในห้องครัว</li>
+                            <li><span class="check-icon">✓</span> ขัดล้างห้องน้ำ</li>
+                            <li><span class="check-icon">✓</span> ทำความสะอาดอ่างล้างหน้าและสุขภัณฑ์</li>
+                        </ul>
+                        <div class="package-footer">
+                            <div class="package-price">เริ่มต้น <strong>799 บาท</strong></div>
+                            <a href="#booking" class="btn btn-secondary select-package-btn" data-package="บริการทำความสะอาดห้องครัวและห้องน้ำ (799 บาท)">
+                                เลือกแพ็กเกจนี้
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Booking & Contact Section -->
+    <section id="booking" class="booking-section">
+        <div class="container">
+            <div class="booking-box">
+                <div class="booking-info">
+                    <h2>จองคิวทำความสะอาดง่ายๆ</h2>
+                    <p>กรอกข้อมูลด้านล่างเพื่อให้เจ้าหน้าที่ติดต่อกลับยืนยันคิวว่างและประเมินพื้นที่ให้บริการ</p>
+                    <div class="contact-details">
+                        <p><strong>เวลาทำการ:</strong> ทุกวัน 08:00 - 18:00 น.</p>
+                        <p><strong>โทรศัพท์:</strong> 08X-XXX-XXXX</p>
+                        <p><strong>LINE Official:</strong> @cleaningservice</p>
+                    </div>
+                </div>
+
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label for="customerName">ชื่อ - นามสกุล *</label>
+                        <input type="text" id="customerName" name="customerName" placeholder="กรอกชื่อของคุณ" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerPhone">เบอร์โทรศัพท์ติดต่อ *</label>
+                        <input type="tel" id="customerPhone" name="customerPhone" placeholder="เช่น 0812345678" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="packageSelect">แพ็กเกจที่สนใจ *</label>
+                        <select id="packageSelect" name="packageSelect" required>
+                            <option value="โปรโมชั่นเริ่มต้น 599 บาท">โปรโมชั่นเริ่มต้น 599 บาท</option>
+                            <option value="บริการทำความสะอาดห้องครัวและห้องน้ำ (799 บาท)">บริการทำความสะอาดห้องครัวและห้องน้ำ (เริ่มต้น 799 บาท)</option>
+                            <option value="บริการทำความสะอาดครั้งใหญ่ (1,299 บาท)">บริการทำความสะอาดครั้งใหญ่ (เริ่มต้น 1,299 บาท)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="serviceDate">วันที่ต้องการรับบริการ *</label>
+                        <input type="date" id="serviceDate" name="serviceDate" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">ยืนยันการจองบริการ</button>
+                    <div id="formFeedback" class="form-feedback"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo-wrap">
+                    <img src="images/logo.png" alt="คลีนนิ่ง CLEANING SERVICE">
+                </div>
+                <div>
+                    <h3>คลีนนิ่ง CLEANING SERVICE</h3>
+                    <p>บ้านสะอาดใจสบาย ใส่ใจทุกรายละเอียด</p>
+                </div>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 คลีนนิ่ง CLEANING SERVICE. สงวนลิขสิทธิ์.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
